@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScentedWax Decor - Handcrafted Wax Decorations</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Particles Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <header>
+        <nav>
+            <div class="logo">ScentedWax Decor</div>
+            
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#delivery">Delivery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <div class="language-selector">
+                    <select id="language-select">
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="ar">العربية</option>
+                    </select>
+                </div>
+                <button id="dark-mode-toggle" class="dark-mode-btn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon dark-mode-icon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-lang-en="ScentedWax Decor" data-lang-fr="ScentedWax Decor" data-lang-ar="سينتيد واكس ديكور">ScentedWax Decor</h1>
+            <p data-lang-en="Discover our exquisite collection of handcrafted wax decorations and scented candles" data-lang-fr="Découvrez notre collection exquise de décorations en cire et bougies parfumées faites main" data-lang-ar="اكتشف مجموعتنا الرائعة من ديكور الشمع المصنوع يدوياً والشموع المعطرة">Discover our exquisite collection of handcrafted wax decorations and scented candles</p>
+
+            <a href="#products" class="cta-button">Explore Collection</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://i.ibb.co/6JsZPSrk/629787730-1195002075955822-4338954560881449124-n.jpg" alt="Elegant decoration" />
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2 data-lang-en="Our Products" data-lang-fr="Nos Produits" data-lang-ar="منتجاتنا">Our Products</h2>
+        <div class="product-grid">
+            <div class="product-card" data-category="scented-candles">
+                <div class="image-container">
+                    <img src="https://i.ibb.co/N6pBKwG6/625885701-1267743981893533-4275504211520773780-n.jpg" alt="Scented Candles" class="clickable-image" />
+                    <div class="click-overlay">
+                        <span class="click-text" data-lang-en="Click Me" data-lang-fr="Cliquez Ici" data-lang-ar="انقر هنا">Click Me</span>
+                    </div>
+                </div>
+                <h3 data-lang-en="Scented Candles" data-lang-fr="Bougies Parfumées" data-lang-ar="الشموع المعطرة">Scented Candles</h3>
+                <p data-lang-en="Handcrafted scented candles" data-lang-fr="Bougies parfumées faites main" data-lang-ar="شموع معطرة مصنوعة يدوياً">Handcrafted scented candles</p>
+                <div class="extra-images" style="display: none;">
+                    <img src="https://i.ibb.co/81dR356/631745950-1294632025833853-416885280653246887-n.jpg" alt="Scented Candles 2" />
+                    <img src="https://i.ibb.co/Jjzz5X7w/3.jpg" alt="Scented Candles 3" />
+                    <img src="https://i.ibb.co/tpLmzYv3/4.jpg" alt="Scented Candles 4" />
+                    <img src="https://i.ibb.co/wnBv5hs/5-n.jpg" alt="Scented Candles 5" />
+                    <img src="https://i.ibb.co/TBSf2N5n/6-n.jpg" alt="Scented Candles 6" />
+                    <img src="https://i.ibb.co/CpZHKKRJ/7-n.jpg" alt="Scented Candles 7" />
+                    <img src="https://i.ibb.co/tPh7SKHW/8-n.jpg" alt="Scented Candles 8" />
+                    <img src="https://i.ibb.co/35q53kpB/9-n.jpg" alt="Scented Candles 9" />
+                    <img src="https://i.ibb.co/ybg4hdK/10-n.jpg" alt="Scented Candles 10" />
+                    <img src="https://i.ibb.co/ppNwKdp/11-n.jpg" alt="Scented Candles 11" />
+                    <img src="https://i.ibb.co/q3dqbjFK/12-n.jpg" alt="Scented Candles 12" />
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="wax-decor">
+                <div class="image-container">
+                    <img src="https://i.ibb.co/QvbLTqHN/13.jpg" alt="Wax Decorations" class="clickable-image" />
+                    <div class="click-overlay">
+                        <span class="click-text" data-lang-en="Click Me" data-lang-fr="Cliquez Ici" data-lang-ar="انقر هنا">Click Me</span>
+                    </div>
+                </div>
+                <h3 data-lang-en="Wax Decorations" data-lang-fr="Décorations en Cire" data-lang-ar="ديكورات الشمع">Wax Decorations</h3>
+                <p data-lang-en="Handcrafted wax art pieces" data-lang-fr="Pièces d'art en cire faites main" data-lang-ar="قطع فنية من الشمع المصنوعة يدوياً">Handcrafted wax art pieces</p>
+                <div class="extra-images" style="display: none;">
+                    <img src="https://i.ibb.co/VcvnWxjb/14-n.jpg" alt="Wax Decorations 2" />
+                    <img src="https://i.ibb.co/2Y5mLf7v/15-n.jpg" alt="Wax Decorations 3" />
+                    <img src="https://i.ibb.co/gb7cQS03/16-n.jpg" alt="Wax Decorations 4" />
+                    <img src="https://i.ibb.co/d4SC7SvV/18-n.jpg" alt="Wax Decorations 5" />
+                    <img src="https://i.ibb.co/21sV7pmr/17-n.jpg" alt="Wax Decorations 6" />
+                    <img src="https://i.ibb.co/zT65082C/19-n.jpg" alt="Wax Decorations 7" />
+                    <img src="https://i.ibb.co/fVQBCzdy/20-n.jpg" alt="Wax Decorations 8" />
+                    <img src="https://i.ibb.co/KpFY793C/21-n.jpg" alt="Wax Decorations 9" />
+                    <img src="https://i.ibb.co/mV5wLW5k/22-n.jpg" alt="Wax Decorations 10" />
+                    <img src="https://i.ibb.co/8nmLQZSw/23-n.jpg" alt="Wax Decorations 11" />
+                    <img src="https://i.ibb.co/1fGWFH28/24-n.jpg" alt="Wax Decorations 12" />
+                </div>
+            </div>
+
+            <div class="product-card" data-category="wax">
+                <div class="image-container">
+                    <img src="https://i.ibb.co/XZK4cKpM/8.png" alt="Scented Wax Products" class="clickable-image" />
+                    <div class="click-overlay">
+                        <span class="click-text" data-lang-en="Click Me" data-lang-fr="Cliquez Ici" data-lang-ar="انقر هنا">Click Me</span>
+                    </div>
+                </div>
+                <h3 data-lang-en="Scented Wax Products" data-lang-fr="Produits en Cire Parfumés" data-lang-ar="منتجات الشمع المعطر">Scented Wax Products</h3>
+                <p data-lang-en="Luxury scented wax items" data-lang-fr="Articles en cire parfumés de luxe" data-lang-ar="قطع الشمع المعطرة الفاخرة">Luxury scented wax items</p>
+                <div class="extra-images" style="display: none;">
+                    <img src="https://i.ibb.co/pB82t5Zw/6.png" alt="Scented Wax Products 2" />
+                    <img src="https://i.ibb.co/xKYhPyj3/7.png" alt="Scented Wax Products 3" />
+                    <img src="https://i.ibb.co/q3WNGZJt/9.png" alt="Scented Wax Products 4" />
+                    <img src="https://i.ibb.co/HLnykHs4/10.png" alt="Scented Wax Products 5" />
+                    <img src="https://i.ibb.co/dwBdvv1s/11.png" alt="Scented Wax Products 6" />
+                    <img src="https://i.ibb.co/chMdGSzy/12.png" alt="Scented Wax Products 7" />
+                    <img src="https://i.ibb.co/Q2ZYjYy/1.png" alt="Scented Wax Products 8" />
+                    <img src="https://i.ibb.co/Sw20mQ8G/2.png" alt="Scented Wax Products 9" />
+                    <img src="https://i.ibb.co/PvGtW043/3.png" alt="Scented Wax Products 10" />
+                    <img src="https://i.ibb.co/ZzRNTX91/4.png" alt="Scented Wax Products 11" />
+                    <img src="https://i.ibb.co/fGHjqj79/5.png" alt="Scented Wax Products 12" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2 data-lang-en="About Us" data-lang-fr="À Propos" data-lang-ar="من نحن">About Us</h2>
+            <p data-lang-en="We specialize in handcrafted wax decorations, bringing sophistication to your home through our curated collection of premium wax art. Each piece is carefully crafted with love and attention to detail." data-lang-fr="Nous nous spécialisons dans les décorations en cire artisanales, apportant de la sophistication à votre maison grâce à notre collection soignée d'art en cire premium. Chaque pièce est soigneusement fabriquée avec amour et attention aux détails." data-lang-ar="نحن متخصصون في ديكور الشمع المصنوع يدوياً، نجلب الرقي إلى منزلك من خلال مجموعتنا المختارة من فن الشمع الفاخر. كل قطعة مصنوعة بعناية فائقة مع الحب والاهتمام بالتفاصيل.">We specialize in handcrafted wax decorations, bringing sophistication to your home through our curated collection of premium wax art. Each piece is carefully crafted with love and attention to detail.</p>
+
+        </div>
+        <div class="about-video">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                <source src="videos/about.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p>
+                <i class="fas fa-info-circle"></i>
+            </p>
+        </div>
+
+
+    </section>
+
+    <section id="delivery" class="delivery">
+        <h2 data-lang-en="Delivery" data-lang-fr="Livraison" data-lang-ar="التوصيل">Delivery</h2>
+        <div class="delivery-info-card">
+            <div class="delivery-icon">
+                <i class="fas fa-truck-fast"></i>
+            </div>
+            <h3 data-lang-en="Livraison partout au Maroc" data-lang-fr="Livraison partout au Maroc" data-lang-ar="التوصيل في جميع أنحاء المغرب">Livraison partout au Maroc</h3>
+            <p data-lang-en="Delivery availability depends on your city and distance. Shipping costs are calculated according to your location." data-lang-fr="La disponibilité de la livraison dépend de votre ville et de la distance. Les frais d'expédition sont calculés selon votre emplacement." data-lang-ar="يعتمد توفر التوصيل على مدينتك والمسافة. يتم احتساب تكاليف الشحن وفقًا لموقعك.">Delivery availability depends on your city and distance. Shipping costs are calculated according to your location.</p>
+            <div class="delivery-features">
+                <span class="feature-tag"><i class="fas fa-map-location-dot"></i> <span data-lang-en="All Cities" data-lang-fr="Toutes les villes" data-lang-ar="جميع المدن">All Cities</span></span>
+                <span class="feature-tag"><i class="fas fa-calculator"></i> <span data-lang-en="Custom Pricing" data-lang-fr="Tarifs personnalisés" data-lang-ar="أسعار مخصصة">Custom Pricing</span></span>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section id="contact" class="contact">
+        <h2 data-lang-en="Contact Us" data-lang-fr="Contactez-Nous" data-lang-ar="اتصل بنا">Contact Us</h2>
+        <div class="contact-methods">
+            <div class="contact-item">
+                <div class="contact-link" style="cursor: default;">
+                    <span class="icon"><i class="fas fa-envelope"></i></span>
+                    <span>scentedwaxdecor@gmail.com</span>
+                </div>
+                <button class="copy-btn" onclick="copyEmail()" title="Copy Email">
+                    <i class="fas fa-copy"></i>
+                </button>
+            </div>
+
+
+
+
+
+            <div class="contact-item">
+                <a href="https://instagram.com/scentedwax_decor1" target="_blank" class="contact-link">
+                    <span class="icon"><i class="fab fa-instagram"></i></span>
+                    <span data-lang-en="Instagram" data-lang-fr="Instagram" data-lang-ar="إنستغرام">Instagram</span>
+                </a>
+            </div>
+            <div class="contact-item">
+                <a href="https://wa.me/212707631072" target="_blank" class="contact-link">
+                    <span class="icon"><i class="fab fa-whatsapp"></i></span>
+                    <span data-lang-en="WhatsApp" data-lang-fr="WhatsApp" data-lang-ar="واتساب">WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-lang-en="&copy; 2023 ScentedWax Decor. All rights reserved." data-lang-fr="&copy; 2023 ScentedWax Decor. Tous droits réservés." data-lang-ar="&copy; 2023 ScentedWax Decor. جميع الحقوق محفوظة.">&copy; 2023 ScentedWax Decor. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for Image Gallery -->
+    <div id="image-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title" class="modal-title">Gallery</h2>
+            <div class="modal-images"></div>
+        </div>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
